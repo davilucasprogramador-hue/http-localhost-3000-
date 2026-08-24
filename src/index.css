@@ -20,6 +20,10 @@ img { max-width: 100%; }
 .fitness-header { border-bottom-color: #b8c9c0; box-shadow: inset 0 3px 0 #507568; }
 .moda-header { border-bottom-color: #d8bfc1; box-shadow: inset 0 3px 0 #965c65; }
 .offers-header { border-bottom-color: #dfc79e; box-shadow: inset 0 3px 0 #c28d3d; }
+.new-header { border-bottom-color: #b9cbd8; box-shadow: inset 0 3px 0 #58758a; }
+.search-header { border-bottom-color: #c7c4d5; box-shadow: inset 0 3px 0 #77718d; }
+.favorites-header { border-bottom-color: #d9bfc4; box-shadow: inset 0 3px 0 #a66370; }
+.default-header { border-bottom-color: #c8c8c3; box-shadow: inset 0 3px 0 #777875; }
 .header-inner { min-height: 82px; display: flex; align-items: center; gap: 56px; }
 .logo { font: 800 27px 'Manrope', sans-serif; letter-spacing: 7px; text-decoration: none; }
 .header nav { display: flex; flex: 1; gap: 28px; align-items: center; }
@@ -85,7 +89,10 @@ img { max-width: 100%; }
 .manifesto h2 { max-width: 880px; margin-bottom: 30px; }
 .text-link { display: inline-block; border-bottom: 1px solid currentColor; padding-bottom: 3px; font-size: 12px; font-weight: 700; letter-spacing: 1.3px; text-decoration: none; text-transform: uppercase; }
 .collection { padding-top: 115px; padding-bottom: 120px; }
-.collection h1, .info-page h1, .success-page h1 { margin: 15px 0 12px; font: 800 clamp(42px, 6vw, 76px)/.95 'Manrope', sans-serif; letter-spacing: -2px; }
+.collection h1, .info-page h1, .success-page h1 { margin: 15px 0 12px; font: 800 clamp(42px, 5.5vw, 72px)/.95 'Manrope', sans-serif; letter-spacing: -2px; }
+.collection-intro-block { position: relative; padding: 12px 0 34px; }
+.collection-intro-block::after { position: absolute; bottom: 0; left: 0; width: 74px; height: 3px; background: var(--accent); content: ''; transform-origin: left; animation: rule-in .7s .3s both; }
+@keyframes rule-in { from { transform: scaleX(0); } to { transform: scaleX(1); } }
 .collection-intro { color: var(--muted); }
 .collection-bar { display: flex; align-items: center; justify-content: space-between; margin: 45px 0 35px; padding: 14px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); color: var(--muted); font-size: 12px; }
 .collection-bar select { border: 0; color: var(--ink); background: transparent; font-size: 12px; }
