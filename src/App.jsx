@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from 'react';
 import { Link, Route, Routes, useLocation, useNavigate, useParams } from 'react-router-dom';
 import { ArrowRight, ChevronLeft, ChevronRight, Heart, Menu, Search, ShoppingBag, User, X, Minus, Plus, Truck, RotateCcw } from 'lucide-react';
 import { motion } from 'framer-motion';
+import { Analytics } from '@vercel/analytics/react';
 
 const REQUESTED_ID = 'prod_01MOQWNTQZFM5DEZS6K9W852QB';
 const images = [
@@ -63,6 +64,7 @@ function App() {
     </Routes>
     <Footer />
     {cartOpen && <CartDrawer items={cartItems} total={total} change={change} remove={remove} onClose={() => setCartOpen(false)} onSuccess={() => { setCart({}); setCartOpen(false); window.location.href = '/sucesso'; }} />}
+    <Analytics />
   </>;
 }
 
